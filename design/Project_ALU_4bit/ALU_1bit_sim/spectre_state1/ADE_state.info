@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("Project_ALU_4bit" "ALU_1bit_sim" "schematic" "spectre")
+descriptionText = "None"

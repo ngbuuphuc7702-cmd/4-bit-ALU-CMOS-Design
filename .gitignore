@@ -1,0 +1,23 @@
+# Cadence lock files and scratch cells
+*.cdslck
+*.cdslck.*
+zviadragSCRATCH*/
+
+# OpenAccess backup files (retain active .oa files)
+*.oa-
+*~
+
+# Generated simulation output
+psf/
+psfbin/
+simulation/
+spectre.out
+
+# Session logs
+CDS.log*
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
